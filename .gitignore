@@ -1,0 +1,6 @@
+mdnsmap
+mdnsmap.exe
+*.exe
+*.dll
+*.so
+*.dylib
