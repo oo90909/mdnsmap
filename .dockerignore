@@ -1,0 +1,25 @@
+# Build artifacts
+mdnsmap
+mdnsmap.exe
+mdnsmap-*
+
+# Local test/runtime files
+test_responder.py
+responder.log
+responder.err
+*.log
+*.err
+
+# VCS / IDE
+.git
+.gitignore
+.idea
+.vscode
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Docs that don't affect the binary
+*.md
